@@ -1,0 +1,32 @@
+package org.astemir.api.common.entity.ai.goals;
+
+import java.util.function.BooleanSupplier;
+import net.minecraft.world.entity.PathfinderMob;
+import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
+
+public class GoalConditionalStroll extends RandomStrollGoal {
+   private BooleanSupplier condition;
+
+   public GoalConditionalStroll(PathfinderMob p_25987_, double p_25988_, BooleanSupplier condition) {
+      super(p_25987_, p_25988_);
+      this.condition = condition;
+   }
+
+   public GoalConditionalStroll(PathfinderMob p_25737_, double p_25738_, int p_25739_, BooleanSupplier condition) {
+      super(p_25737_, p_25738_, p_25739_);
+      this.condition = condition;
+   }
+
+   public GoalConditionalStroll(PathfinderMob p_25741_, double p_25742_, int p_25743_, boolean p_25744_, BooleanSupplier condition) {
+      super(p_25741_, p_25742_, p_25743_, p_25744_);
+      this.condition = condition;
+   }
+
+   public boolean m_8036_() {
+      return super.m_8036_() && this.condition.getAsBoolean();
+   }
+
+   public boolean m_8045_() {
+      return super.m_8045_() && this.condition.getAsBoolean();
+   }
+}

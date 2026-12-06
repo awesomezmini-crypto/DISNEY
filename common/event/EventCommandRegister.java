@@ -1,0 +1,16 @@
+package org.astemir.api.common.event;
+
+import net.minecraftforge.event.RegisterCommandsEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import org.astemir.api.common.commands.GFXEffectCommand;
+import org.astemir.api.common.commands.PlayActionCommand;
+import org.astemir.api.common.commands.PlayAnimationCommand;
+
+public class EventCommandRegister {
+   @SubscribeEvent
+   public static void onRegisterCommands(RegisterCommandsEvent e) {
+      GFXEffectCommand.register(e.getDispatcher());
+      PlayAnimationCommand.register(e.getDispatcher());
+      PlayActionCommand.register(e.getDispatcher());
+   }
+}
