@@ -1,15 +1,16 @@
 import { useEffect, useState } from 'react';
-import { BookOpen, Globe, Hammer, HeartPulse, Swords } from 'lucide-react';
+import { BookOpen, Globe, Hammer, HeartPulse, Package, Swords } from 'lucide-react';
 import { ArenaView } from './components/ArenaView';
 import { BestiaryView } from './components/BestiaryView';
 import { CraftingAndItemsView } from './components/CraftingAndItemsView';
+import { ForgeExportView } from './components/ForgeExportView';
 import { Locale, TRANSLATIONS } from './data/modData';
 import { playHeartbeatSound } from './utils/audio';
 
-type TabId = 'arena' | 'bestiary' | 'crafting';
+type TabId = 'arena' | 'bestiary' | 'crafting' | 'export';
 
 export default function App() {
-  const [tab, setTab] = useState<TabId>('arena');
+  const [tab, setTab] = useState<TabId>('export');
   const [locale, setLocale] = useState<Locale>('en_us');
   const [panicTicks, setPanicTicks] = useState(0);
   const [panicPhase, setPanicPhase] = useState(0);
@@ -107,12 +108,13 @@ export default function App() {
           </div>
 
           {/* Navigation Tabs */}
-          <div className="mx-auto flex max-w-6xl gap-1 px-4">
+          <div className="mx-auto flex max-w-6xl gap-1 overflow-x-auto px-4">
             {(
               [
                 { id: 'arena', label: 'Combat Arena', icon: Swords },
                 { id: 'bestiary', label: 'Bestiary & Textures', icon: BookOpen },
                 { id: 'crafting', label: 'Items, Crafting & Audio', icon: Hammer },
+                { id: 'export', label: 'Forge 1.20.1 Export', icon: Package },
               ] as const
             ).map((item) => {
               const Icon = item.icon;
@@ -162,6 +164,8 @@ export default function App() {
               onCraftHat={() => setCraftedHats((h) => h + 1)}
             />
           )}
+
+          {tab === 'export' && <ForgeExportView />}
         </main>
       </div>
     </div>
