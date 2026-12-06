@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "org/astemir/pussinboots/mixin/MixinEntityCat": {
+      "tick": "Lnet/minecraft/world/entity/animal/Cat;m_8119_()V"
+    }
+  },
+  "data": {
+    "searge": {
+      "org/astemir/pussinboots/mixin/MixinEntityCat": {
+        "tick": "Lnet/minecraft/world/entity/animal/Cat;m_8119_()V"
+      }
+    }
+  }
+}

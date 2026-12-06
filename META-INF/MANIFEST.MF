@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: pussinboots
+Specification-Vendor: Astemir
+Specification-Version: 1
+Implementation-Title: PussInBootsMod
+Implementation-Version: 1.0
+Implementation-Vendor: Astemir
+Implementation-Timestamp: 2023-02-15T20:48:04+0300
+MixinConfigs: pussinboots.mixins.json
+

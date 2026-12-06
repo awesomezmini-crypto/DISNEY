@@ -1,0 +1,13 @@
+{
+  "item.guitar": {
+    "sounds": [
+      "pussinboots:item/guitar"
+    ]
+  },
+  "misc.heartbeat": {
+    "sounds": [
+      "pussinboots:misc/heartbeat_0",
+      "pussinboots:misc/heartbeat_1"
+    ]
+  }
+}
