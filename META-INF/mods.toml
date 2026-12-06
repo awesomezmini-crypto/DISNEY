@@ -1,29 +1,24 @@
-modLoader = "javafml" #mandatory
-loaderVersion = "[43,)" #mandatory This is typically bumped every Minecraft version by Forge. See our download page for lists of versions.
-license = "All Rights Reserved"
-[[mods]] #mandatory
-modId = "pussinboots" #mandatory
-version = "${file.jarVersion}" #mandatory
-displayName = "Puss In Boots" #mandatory
-authors = "Astemir" #optional
-description = '''
-Puss in boots.
-'''
-[[dependencies.pussinboots]] #optional
-modId = "forge" #mandatory
-mandatory = true #mandatory
-versionRange = "[43,)" #mandatory
-ordering = "NONE"
-side = "BOTH"
-[[dependencies.pussinboots]]
-modId = "minecraft"
-mandatory = true
-versionRange = "[1.19.2,1.20)"
-ordering = "NONE"
-side = "BOTH"
-[[dependencies.pussinboots]]
-modId = "skillsapi"
-mandatory = true
-versionRange = "[1.3]"
-ordering = "AFTER"
-side = "BOTH"
+modLoader="javafml"
+loaderVersion = "[43,)"
+license="All rights reserved"
+[[mods]]
+modId="skillsapi"
+version="1.3"
+displayName="Skills API"
+logoFile="pack.png"
+credits="Useful features and requirements for SkillSun's mods."
+authors="Astemir"
+description=''''''
+[[dependencies.skillsapi]]
+    modId="forge"
+    mandatory=true
+    versionRange = "[43,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.skillsapi]]
+    modId="minecraft"
+    mandatory=true
+    versionRange = "[1.19.2,1.20)"
+    ordering="NONE"
+    side="BOTH"
