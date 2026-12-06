@@ -1,0 +1,5 @@
+{
+  "name": "Puss In Boots Mod",
+  "description": "Interactive web recreation of Astemir's Puss In Boots Minecraft 1.19.2 Forge mod — live boss combat arena, entity bestiary, shapeless crafting table, texture viewer, and real mod audio.",
+  "requestFramePermissions": []
+}
